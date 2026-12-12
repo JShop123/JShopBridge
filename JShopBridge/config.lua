@@ -14,19 +14,19 @@ Config.CheckVersion = true  -- Automatically checks for updates on all installed
 -- Change to a specific value only if you want to force a manual override.
 
 -- Framework
--- Options: 'auto', 'esx', 'qb', 'qbox'
+-- Options: 'esx', 'qb', 'qbox'
 Config.Framework  = 'esx'
 
 -- Inventory System
--- Options: 'auto', 'ox_inventory', 'qs-inventory', 'qb-inventory', 'ps-inventory', 'framework'
+-- Options: 'ox_inventory', 'qs-inventory', 'qb-inventory', 'ps-inventory'
 Config.Inventory  = 'ox_inventory'
 
 -- Appearance / Clothing System
--- Options: 'auto', 'illenium-appearance', 'fivem-appearance', 'qb-clothing', 'esx_skin'
+-- Options: 'illenium-appearance', 'fivem-appearance', 'qb-clothing', 'esx_skin'
 Config.Appearance = 'illenium-appearance'
 
 -- Target System
--- Options: 'auto', 'ox_target', 'qb-target', or false (falls back to TextUI where supported)
+-- Options: 'ox_target', 'qb-target', or false (falls back to TextUI where supported)
 Config.Target     = 'ox_target'
 
 --=========================================================================--
@@ -57,8 +57,8 @@ Config.AdminGroups = {
 --=========================================================================--
 
 -- Notification system
--- Options: 'auto' (uses framework native or ox_lib fallback), 'esx', 'qb', 'qbox', 'ox', 'custom'
-Config.Notify             = 'auto'
+-- Options:  'esx', 'qb', 'qbox', 'ox', 'custom'
+Config.Notify             = 'esx'
 Config.DefaultNotifyTitle = 'Info' -- Fallback title when no explicit title is provided
 
 -- Custom notification handler (used when Config.Notify = 'custom')
@@ -106,4 +106,4 @@ end
 -- 3D positional audio system
 -- 'auto' prioritizes 'xsound' and falls back to 'interact-sound'
 -- Options: 'auto', 'xsound', 'interact-sound', false
-Config.Audio = 'auto'
+Config.Audio = 'xsound'
