@@ -15,19 +15,19 @@ Config.CheckVersion = true  -- Automatically checks for updates on all installed
 
 -- Framework
 -- Options: 'auto', 'esx', 'qb', 'qbox'
-Config.Framework  = 'auto'
+Config.Framework  = 'esx'
 
 -- Inventory System
 -- Options: 'auto', 'ox_inventory', 'qs-inventory', 'qb-inventory', 'ps-inventory', 'framework'
-Config.Inventory  = 'auto'
+Config.Inventory  = 'ox_inventory'
 
 -- Appearance / Clothing System
 -- Options: 'auto', 'illenium-appearance', 'fivem-appearance', 'qb-clothing', 'esx_skin'
-Config.Appearance = 'auto'
+Config.Appearance = 'illenium-appearance'
 
 -- Target System
 -- Options: 'auto', 'ox_target', 'qb-target', or false (falls back to TextUI where supported)
-Config.Target     = 'auto'
+Config.Target     = 'ox_target'
 
 --=========================================================================--
 -- 👑 3. ADMIN PERMISSIONS

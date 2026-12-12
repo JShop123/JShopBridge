@@ -14,18 +14,18 @@ shared_scripts {
 
 client_scripts {
     'utils/client/*.lua',
-    'frameworks/**/client.lua',
-    'appearances/**/client.lua',
+    'frameworks/***/client.lua',
+    'appearances/***/client.lua',
     'targets/*.lua',
-    'inventories/**/client.lua',
+    'inventories/***/client.lua',
     'customize/client/*.lua'
 }
 
 server_scripts {
     '@oxmysql/lib/MySQL.lua',
     'utils/server/*.lua',
-    'frameworks/**/server.lua',
-    'inventories/**/server.lua',
+    'frameworks/***/server.lua',
+    'inventories/***/server.lua',
     'customize/server/*.lua'
 }
 
@@ -40,10 +40,10 @@ dependencies {
 
 escrow_ignore {
     'config.lua',
-    'appearances/**/*.lua',
-    'frameworks/**/*.lua',
+    'appearances/***/*.lua',
+    'frameworks/***/*.lua',
     'targets/*.lua',
-    'inventories/**/*.lua',
+    'inventories/***/*.lua',
     'customize/client/*.lua',
     'customize/server/*.lua'
 }
